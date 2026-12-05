@@ -16,7 +16,7 @@
 
 > This project is made in Python using the `CustomTkinter` library for the UI, `Tkinter` for the file importing aspect, and `FFMPEG` for video manipulation. 
 
-# How it works
+## How it works
 
 After running `gui.py`, a ui is opened where you can import an mp4 file. `FFMPEG` is used to convert the video to 15fps frames then the Floyd-Steinberg dithering algorithm is used to convert the frames into black and white while it looks like there are shades of grey. After this, the converted frames are put into a binary buffer (.bin) that the SSD1306 display can use.
 
